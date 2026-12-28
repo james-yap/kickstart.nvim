@@ -1,8 +1,8 @@
 -- Personal options / UI overrides applied after upstream kickstart setup.
 
--- Yank to host clipboard over SSH.
+-- Yank to the client clipboard over SSH or Rex.
 -- Paste still from unnamed register for terminal security.
-if vim.env.SSH_CONNECTION then
+if vim.env.SSH_CONNECTION or vim.env.TERM_PROGRAM == 'rex' then
   local osc52 = require('vim.ui.clipboard.osc52')
   local function paste()
     return {
