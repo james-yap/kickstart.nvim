@@ -30,8 +30,7 @@ end
 vim.o.relativenumber = true
 vim.opt.colorcolumn = "80"
 
--- Prefer built-in quiet over the upstream tokyonight install/setup.
-vim.o.background = 'dark'
+-- Leave 'background' unset so Neovim can follow the terminal.
 vim.cmd.colorscheme 'catppuccin'
 
 -- Richer cursor location in mini.statusline.
